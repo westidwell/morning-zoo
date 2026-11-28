@@ -1,0 +1,14 @@
+{
+  "name": "morning-zoo",
+  "description": "Morning Zoo: your week as a two-voice morning radio show.",
+  "owner": {
+    "name": "Wes Tidwell"
+  },
+  "plugins": [
+    {
+      "name": "morning-zoo",
+      "source": "./plugins/morning-zoo",
+      "description": "Your week as a two-voice morning radio show, written from your calendar and voiced with the ElevenLabs connector."
+    }
+  ]
+}

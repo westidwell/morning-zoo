@@ -1,0 +1,11 @@
+{
+  "name": "morning-zoo",
+  "displayName": "Morning Zoo",
+  "version": "0.1.0",
+  "description": "Your week as a two-voice morning radio show. Claude writes it from your calendar, the ElevenLabs connector voices it, and it is waiting for you Monday morning.",
+  "author": { "name": "Wes Tidwell", "url": "https://westidwell.com" },
+  "homepage": "https://github.com/westidwell/morning-zoo",
+  "repository": "https://github.com/westidwell/morning-zoo",
+  "license": "MIT",
+  "keywords": ["calendar", "audio", "radio", "elevenlabs", "weekly-briefing"]
+}
