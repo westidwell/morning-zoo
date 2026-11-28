@@ -7,7 +7,7 @@ description: >
   Covers first-time setup (connectors, cast, voices), writing the script from the calendar,
   voicing it with the ElevenLabs connector, and scheduling the weekly run.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Wes Tidwell"
 ---
 
@@ -46,7 +46,7 @@ Tell the user in one line what is about to happen, then:
    producer name and manner (default: Pip, dry, has heard it all), length (short, about 2 minutes, or standard, about 3.5),
    and the day and time the show should be waiting (default: Monday, 5:30 AM).
    Also say: "The free show ends with a two-second credit, 'Made on Volundr FM'. Keep it or drop it?" Default is keep.
-3. **Pick the voices.** Search the ElevenLabs voice list twice: once for an energetic radio host that fits the host, once for a dry, wry radio presenter that fits the producer. Offer the best two of each by name with one line on how each sounds. The user picks, or says "you pick". Write the names and the voice ids into the show card. A voice id only ever comes from the voice list or from the user.
+3. **Pick the voices.** Search the ElevenLabs voice list with two or three plain words at a time. A long phrase such as "dry wry radio presenter" returns nothing. For the host, try "energetic radio host", then "radio DJ". For the producer, try "radio presenter", then "sarcastic", then "news presenter". If a search comes back empty, shorten it and search again. Pick two voices that are easy to tell apart: a different gender or a different accent. Offer the best two of each by name with one line on how each sounds. The user picks, or says "you pick". Write the names and the voice ids into the show card. A voice id only ever comes from the voice list or from the user.
 4. **Say what the first episode will cost** before spending anything: read the account's credits, then use the cost figures in `references/audio-recipe.md`. If the credits are short, say so and stop. Never buy credits or change a plan.
 5. **Make the pilot episode** with Section B. On a first run, always show the script and wait for a yes before voicing it.
 6. **Hand over the show card**, then offer the weekly run. If this app has a scheduling tool and the user says yes, create one weekly task for the day and time on the card. Its prompt must stand alone: "Use the morning-zoo skill to make this week's episode. No questions. Show card:" followed by the whole card. If there is no scheduling tool, tell the user to say "make this week's zoo" whenever they want one.

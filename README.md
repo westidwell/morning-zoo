@@ -76,7 +76,7 @@ The exact steps, the costs and the traps are in [`audio-recipe.md`](plugins/morn
 
 ## Status
 
-Version 0.1. The audio steps are proven: they made a real 3 minute 35 second episode in November 2026, and a transcript of the result matched the script word for word. The guided setup is new and has not been run by outside users yet. It was built and tested on an ElevenLabs Creator plan; smaller plans are untested. If it trips, [open an issue](../../issues) and say where.
+Version 0.1.1. The audio steps are proven: they made a real 3 minute 35 second episode in November 2026, and a transcript of the result matched the script word for word. The voice search words in the setup were checked against the live ElevenLabs voice list. The guided setup as a whole is new and has not been run by outside users yet. It was built and tested on an ElevenLabs Creator plan; smaller plans are untested. If it trips, [open an issue](../../issues) and say where.
 
 ## Test
 
